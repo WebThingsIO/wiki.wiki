@@ -88,8 +88,10 @@ Other differences:
 * The Mozilla specification also defines link relation types of `properties`, `actions` and `events` and uses an `alternate` link relation to point to a WebSocket endpoint and HTML UI for a web thing.
 * The Mozilla specification uses `mediaType` rather than `type` and does not define an `anchor` member of a Link.
 * The Mozilla specification does not define `op`, `contentType`, `contentEncoding`, `subprotocol`, `security`, `scopes` or `response` members of a `Link` as the W3C specification does for a `Form`.
+* The Mozilla specification uses links at the top level of the Thing Description to link to `Properties`, `Actions` and `Events` resources which are an aggregation of individual `Property`, `Action` and `Event` resources respectively. This allows for operations such as getting the value of all properties at once, getting a list of action requests of all types and getting a log of all events for a device.
 
 # Protocol Bindings
 * The Mozilla specification defines a concrete [REST API](https://iot.mozilla.org/wot/#web-thing-rest-api) and [WebSocket sub-protocol](https://iot.mozilla.org/wot/#web-thing-websocket-api), whereas the W3C specification only defines a basic [HTTP protocol binding](https://www.w3.org/TR/wot-thing-description/#http-binding-assertions) with a small number of defaults.
+* The Mozilla specification provides mechanisms to get a list of action requests, query the status of an action and cancel an action. At the time of writing this is not currently possible to express using a W3C thing description.
 * The Mozilla specification does not support the use of non-web protocols like MQTT as this is considered out of scope for the Web of Things.
 * The W3C specification does not provide any guidance on error conditions.
