@@ -91,5 +91,5 @@ Other differences:
 
 # Protocol Bindings
 * The Mozilla specification defines a concrete [REST API](https://iot.mozilla.org/wot/#web-thing-rest-api) and [WebSocket sub-protocol](https://iot.mozilla.org/wot/#web-thing-websocket-api), whereas the W3C specification only defines a basic [HTTP protocol binding](https://www.w3.org/TR/wot-thing-description/#http-binding-assertions) with a small number of defaults.
-* The Mozilla specification does not support the use of non-web protocols like MQTT.
-* The W3C specification also does not provide any guidance on error conditions.
+* The Mozilla specification does not support the use of non-web protocols like MQTT as this is considered out of scope for the Web of Things.
+* The W3C specification does not provide any guidance on error conditions.
