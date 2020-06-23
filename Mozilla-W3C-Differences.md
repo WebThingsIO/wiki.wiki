@@ -1,4 +1,4 @@
-This wiki page documents differences between the Mozilla and W3C specifications for Thing Descriptions (TDs), with a view to converging them over time.
+This wiki page documents differences between the [Mozilla](https://iot.mozilla.org/wot) and [W3C](https://www.w3.org/TR/wot-thing-description/) specifications for Thing Descriptions (TDs), with a view to converging them over time.
 
 Note: This is not a complete list and will be added to and removed from over time.
 
@@ -23,7 +23,7 @@ Note: This is not a complete list and will be added to and removed from over tim
 * `forms`
   * Not in Mozilla TD (see Links vs. Forms section)
 * `security`
-  * This is not in the Mozilla specification, but there is actually a security member in the Thing Descriptions exposed by the WebThings Gateway. This was judged to be largely pointless since the Thing Descriptions themselves are authenticated and therefore if a client has access to this metadata it already knows about the security requirements. The gateway does not support security metadata for web things consumed/proxied by the web thing adapter acting as a client. This means all local web things are assumed to be unauthenticated, which is a significant shortcoming of the implementation.
+  * This is not in the Mozilla specification, but there is actually a security member in the Thing Descriptions exposed by the WebThings Gateway. This was judged to be largely pointless since the Thing Descriptions themselves are authenticated and therefore if a client has access to this metadata it already knows about the security requirements. The gateway does not support security metadata for web things consumed/proxied by the web thing adapter acting as a client. This means all local web things being proxied are assumed to be unauthenticated, which is a significant shortcoming of the implementation.
 * `securityDefinitions`
   * Not in Mozilla TD.
 
@@ -64,7 +64,7 @@ Note: This is not a complete list and will be added to and removed from over tim
   * See Links vs. Forms section.
 * `uriVariables`
   * Not in Mozilla TD.
-* `uriVariables`
+* `subscription`
   * Not in Mozilla TD. There is no concept of subscriptions in the REST API (where polling is used), and the WebSocket API describes the content of an `addEventSubscription` message.
 * `data`
   * Not in Mozilla TD. Currently the data schema for an event exists at the top level of the `Event` object.
@@ -79,7 +79,7 @@ Note: This is not a complete list and will be added to and removed from over tim
 
 # Links vs. Forms
 
-The biggest difference between the Mozilla and W3C specification is that the W3C specification defines both `links` and `forms` whereas the Mozilla specification only defines `links`. This is due to an architectural difference where the Mozilla specification defines a concrete REST API and WebSocket sub-protocol in the specification itself, whereas the W3C specification relies on APIs and protocols being described by metadata in an instance of a Thing Description using `forms`.
+The biggest difference between the Mozilla and W3C specifications is that the W3C specification defines both `links` and `forms` whereas the Mozilla specification only defines `links`. This is due to an architectural difference where the Mozilla specification defines a concrete REST API and WebSocket sub-protocol in the specification itself, whereas the W3C specification relies on APIs and protocols being described by metadata in an instance of a Thing Description using `forms`.
 
 For very simple examples, links from the Mozilla specification work in the same way as forms in the W3C specifcation (they have a `href`, `rel` and `mediaType` member). However, the WebThings Gateway implementation assumes that all web things follow the [Web Thing REST API](https://iot.mozilla.org/wot/#web-thing-rest-api) and/or [Web Thing WebSocket API](https://iot.mozilla.org/wot/#web-thing-websocket-api) and will not attempt to communicate with a web thing by parsing its form members. The Thing Descriptions exposed by the gateway contain only `links`, not `forms`.
 
@@ -87,7 +87,9 @@ Other differences:
 
 * The Mozilla specification also defines link relation types of `properties`, `actions` and `events` and uses an `alternate` link relation to point to a WebSocket endpoint and HTML UI for a web thing.
 * The Mozilla specification uses `mediaType` rather than `type` and does not define an `anchor` member of a Link.
-* The Mozilla specification does not define `op`, `contentType`, `contentEncoding`, `subprotocol`, `security`, `scopes` or `response` members of a Link as the W3C specification does for a `Form`.
+* The Mozilla specification does not define `op`, `contentType`, `contentEncoding`, `subprotocol`, `security`, `scopes` or `response` members of a `Link` as the W3C specification does for a `Form`.
 
-# Protocol Bindngs
-* The Mozilla specification defines a concrete REST API and WebSocket sub-protocol, whereas the W3C specification only defines a basic HTTP protocol binding with a small number of features. The W3C specification also does not provide any guidance on error conditions.
+# Protocol Bindings
+* The Mozilla specification defines a concrete [REST API](https://iot.mozilla.org/wot/#web-thing-rest-api) and [WebSocket sub-protocol](https://iot.mozilla.org/wot/#web-thing-websocket-api), whereas the W3C specification only defines a basic [HTTP protocol binding](https://www.w3.org/TR/wot-thing-description/#http-binding-assertions) with a small number of defaults.
+* The Mozilla specification does not support the use of non-web protocols like MQTT.
+* The W3C specification also does not provide any guidance on error conditions.
