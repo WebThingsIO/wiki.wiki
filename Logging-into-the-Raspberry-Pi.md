@@ -28,7 +28,7 @@ and provide a password of `raspberry`. Note that using SSH requires a network co
 
 # Enabling Wifi
 
-You can create a `wpa_supplicant.conf` file and put it into the `/boot` partition (there are 2 partitions on the SD card, the first is a FAT formatted boot partition and the second is an EXT4 formatted partition with the root filesystem). You `wpa_supplicant.conf` file should look like this:
+You can create a `wpa_supplicant.conf` file and put it into the `/boot` partition (there are 2 partitions on the SD card, the first is a FAT formatted boot partition and the second is an EXT4 formatted partition with the root filesystem). Your `wpa_supplicant.conf` file should look like this:
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
