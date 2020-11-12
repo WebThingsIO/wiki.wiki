@@ -1,19 +1,17 @@
-1. Bump the [semantic version](http://semver.org/) in [package.json](https://github.com/mozilla-iot/gateway/blob/master/package.json)
-2. Push the bump to master
-3. Build the release using [rpi-image-builder](https://github.com/mozilla-iot/rpi-image-builder)
-4. Download the generated <prefix>-gateway.tar.gz file
-5. run `./tools/generate-release.sh -g <prefix>-gateway.tar.gz`
-6. You'll find the newly generated release files in the `ota` directory (can be modified using the -o option with generate-releases.sh)
-7. On github create a release using the version from step 1 as its tag name (e.g. 0.9.2)
-8. Attach the release archives to this release
-9. Publish the release when ready or save as a draft
-
-Example testing release: https://github.com/mrstegeman/gateway/releases/tag/0.10.0
+1. Bump the [semantic version](http://semver.org/) in [`package.json`](https://github.com/WebThingsIO/gateway/blob/master/package.json).
+2. Bump the version in [`webthings-gateway.spec`](https://github.com/WebThingsIO/gateway/blob/master/rpm/webthings-gateway.spec).
+3. Update the [debian changelog](https://github.com/WebThingsIO/gateway/blob/master/deb/debian/changelog).
+4. Update the `gateway-addon` node dependency and regenerate `package-lock.json` (e.g. `rm -rf node_modules package-lock.json && npm install`).
+5. Update the `gateway_addon` python depedency in `tools/post-upgrade.sh`, `deb/generate-tarball.sh`, `rpm/generate-tarball.sh`, and `image/stage3/01-install-deps/01-run-chroot.sh`.
+6. Push the bump to master.
+7. Tag the release, e.g. `git tag 1.0.0` and push the tag to GitHub.
+8. The CI jobs will take care of most release tasks. Some packages may need to be built manually via `deb/build-deb-manual.sh` and/or `rpm/build-rpm-manual.sh`.
+9. Uncheck the prerelease flag on the release when ready.
 
 # What Comes Next
-1. Gateway's `cron` runs [tools/check-for-update.js](https://github.com/mozilla-iot/gateway/blob/master/tools/check-for-update.js)
-2. This script notices the new release and runs [tools/upgrade.sh](https://github.com/mozilla-iot/gateway/blob/master/tools/upgrade.sh).
-3. [tools/upgrade.sh](https://github.com/mozilla-iot/gateway/blob/master/tools/upgrade.sh) performs the upgrade process
+1. Gateway's `cron` runs [tools/check-for-update.js](https://github.com/WebThingsIO/gateway/blob/master/tools/check-for-update.js)
+2. This script notices the new release and runs [tools/upgrade.sh](https://github.com/WebThingsIO/gateway/blob/master/tools/upgrade.sh).
+3. [tools/upgrade.sh](https://github.com/WebThingsIO/gateway/blob/master/tools/upgrade.sh) performs the upgrade process
 
 # The Upgrade Process
 1. Download and verify `gateway-<hash>.tar.gz`
@@ -30,11 +28,8 @@ Example testing release: https://github.com/mrstegeman/gateway/releases/tag/0.10
 
 # Rolling Back
 1. Move the current gateway to `gateway_failed`
-2. Move the the old gateway to `gateway`
+2. Move the the `gateway_old` to `gateway`
 
 # Testing an OTA release
 
 See [[Testing prerelease OTA updates]].
-
-# Future Work
-- Allow omitting `node_modules` from releases
