@@ -1,7 +1,7 @@
 The WebThings module ownership governance system is inspired by (shamelessly copied from) the [Mozilla module ownership system](https://www.mozilla.org/en-US/about/governance/policies/module-ownership/).
 
 
-# Mozilla Modules and Module Owners
+# Modules and Module Owners
 
 The WebThings project is too big for any one person to make the decisions. Instead, decision-making is distributed to a range of participants through the project being split into “Modules”, each of which has a Module Owner. A module is, in the case of code, a piece of functionality, or in the case of non-code, an activity, with reasonably well-defined boundaries. (Some of the below explanation is code-focussed, but analogous points can be made for non-code.)
 
