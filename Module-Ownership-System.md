@@ -3,7 +3,7 @@ The WebThings module ownership governance system is inspired by (shamelessly cop
 
 # Modules and Module Owners
 
-The WebThings project is too big for any one person to make the decisions. Instead, decision-making is distributed to a range of participants through the project being split into “Modules”, each of which has a Module Owner. A module is, in the case of code, a piece of functionality, or in the case of non-code, an activity, with reasonably well-defined boundaries. (Some of the below explanation is code-focussed, but analogous points can be made for non-code.)
+The [WebThings](https://webthings.io) project is too big for any one person to make the decisions. Instead, decision-making is distributed to a range of participants through the project being split into “Modules”, each of which has a Module Owner. A module is, in the case of code, a piece of functionality, or in the case of non-code, an activity, with reasonably well-defined boundaries. (Some of the below explanation is code-focussed, but analogous points can be made for non-code.)
 
 Of course, “reasonably well-defined boundaries” doesn’t provide absolute clarity. Trying to create absolute definitions would require elaborate rules and exceptions that aren’t needed in most cases. Rather than spend energy devising such definitions, we prefer to let module owners manage any overlap or shared ownership if possible, with mediation when necessary.
 
