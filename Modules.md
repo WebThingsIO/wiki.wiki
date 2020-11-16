@@ -1,0 +1,86 @@
+This page documents the modules and sub-modules which make up the [WebThings](https://webthings.io) open source project, as per the WebThings [[Module Ownership System]].
+
+If you wish to volunteer to become an owner or peer of an existing module, or want to propose the creation of a sub-module, contact the owner of the module or parent module, or contact the top level module owners at team@webthings.io.
+
+Only module owners may edit this page. They may:
+* Update any information about their module except the name of the owner
+* Add or remove sub-modules
+* Change the owner of a sub-module
+* Add emeritus owners or peers
+
+# WebThings
+
+* Description: Top level WebThings module
+* Owner: [@benfrancis](https://github.com/benfrancis), [@mrstegeman](https://github.com/mrstegeman)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO
+
+## WebThings Gateway
+* Description: WebThings Gateway
+* Owner: [@benfrancis](https://github.com/benfrancis), [@mrstegeman](https://github.com/mrstegeman)
+* Peers: [@tim-hellhake](https://github.com/tim-hellhake)
+* Source: https://github.com/WebThingsIO/gateway
+
+### Rules Engine
+* Description: WebThings Gateway rules engine
+* Owner: (none)
+* Owner(s) Emeritus: [@hobinjk](https://github.com/hobinjk)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/gateway/tree/master/src/rules-engine, (various)
+
+### Logging System
+* Description: WebThings Gateway logging system
+* Owner: (none)
+* Owner(s) Emeritus: [@hobinjk](https://github.com/hobinjk)
+* Peers: (none)
+* Source: (various)
+
+### Add-ons System
+* Description: WebThings Gateway add-ons system
+* Owner: (none)
+* Owner(s) Emeritus: [@dhylands](https://github.com/dhylands)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/gateway/tree/master/src/plugin
+
+### Zigbee Adapter
+* Description: WebThings Gateway Zigbee adapter add-on
+* Owner: (none)
+* Owner(s) Emeritus: [@dhylands](https://github.com/dhylands)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/zigbee-adapter/
+
+### Z-Wave Adapter
+* Description: WebThings Gateway Z-Wave adapter add-on
+* Owner: (none)
+* Owner(s) Emeritus: [@dhylands](https://github.com/dhylands)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/zwave-adapter
+
+## WebThings Framework
+
+## WebThings Cloud
+### Registration Server
+* Description: Registration server
+* Owner: [@mrstegeman](https://github.com/mrstegeman)
+* Owner(s) Emeritus: [@fabricedesre](https://github.com/fabricedesre)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/registration_server
+
+## WebThings website
+* Description: The WebThings website at webthings.io
+* Owner: [@benfrancis](https://github.com/benfrancis)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/webthings.io
+
+## Documentation
+* Description: WebThings Documentation
+* Owner: [@disquisitioner](https://github.com/disquisitioner)
+* Owner(s) Emeritus: [@kgiori](https://github.com/kgiori)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/docs
+
+## Module Ownership System
+* Description: The governance system of the WebThings project
+* Owner: [@benfrancis](https://github.com/benfrancis)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/wiki/wiki/Module-Ownership-System
