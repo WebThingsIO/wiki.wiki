@@ -16,7 +16,7 @@ Only module owners may edit this page. They may:
 * Source: https://github.com/WebThingsIO
 
 ## WebThings Gateway
-* Description: WebThings Gateway
+* Description: [WebThings Gateway](https://webthings.io/gateway)
 * Owner: [@benfrancis](https://github.com/benfrancis), [@mrstegeman](https://github.com/mrstegeman)
 * Peers: [@tim-hellhake](https://github.com/tim-hellhake)
 * Source: https://github.com/WebThingsIO/gateway
@@ -57,6 +57,24 @@ Only module owners may edit this page. They may:
 * Source: https://github.com/WebThingsIO/zwave-adapter
 
 ## WebThings Framework
+* Description: [WebThings Framework](https://webthings.io/framework)
+* Owner: [@mrstegeman](https://github.com/mrstegeman)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/webthing-node, https://github.com/WebThingsIO/webthing-python, https://github.com/WebThingsIO/webthing-java, https://github.com/WebThingsIO/webthing-rust, https://github.com/WebThingsIO/webthing-arduino, https://github.com/WebThingsIO/webthing-upy
+
+### webthing-arduino
+* Description: Arduino web thing library
+* Owner: (none)
+* Peers: (none)
+* Owner(s) Emeritus: [@hobinjk](https://github.com/hobinjk)
+* Source: https://github.com/WebThingsIO/webthing-arduino
+
+### webthing-upy
+* Description: MicroPython web thing library
+* Owner: (none)
+* Peers: (none)
+* Owner(s) Emeritus: [@dhylands](https://github.com/dhylands)
+* Source: https://github.com/WebThingsIO/webthing-upy
 
 ## WebThings Cloud
 ### Registration Server
@@ -67,7 +85,7 @@ Only module owners may edit this page. They may:
 * Source: https://github.com/WebThingsIO/registration_server
 
 ## WebThings website
-* Description: The WebThings website at webthings.io
+* Description: The WebThings website at [webthings.io](https://webthings.io)
 * Owner: [@benfrancis](https://github.com/benfrancis)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/webthings.io
