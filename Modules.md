@@ -37,7 +37,7 @@ Only module owners may edit this page. They may:
 
 ### Add-ons System
 * Description: WebThings Gateway add-ons system
-* Owner: (none)
+* Owner: [@mrstegeman](https://github.com/mrstegeman)
 * Owner(s) Emeritus: [@dhylands](https://github.com/dhylands)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/gateway/tree/master/src/plugin
