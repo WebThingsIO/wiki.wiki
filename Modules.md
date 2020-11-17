@@ -88,7 +88,7 @@ Only module owners may edit this page. They may:
 * Description: The WebThings website at [webthings.io](https://webthings.io)
 * Owner: [@benfrancis](https://github.com/benfrancis)
 * Peers: (none)
-* Source: https://github.com/WebThingsIO/webthings.io
+* Source: https://github.com/webthingsio/webthingsio.github.io
 
 ## Documentation
 * Description: WebThings Documentation
