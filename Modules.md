@@ -46,14 +46,14 @@ Only module owners may edit this page. They may:
 * Description: WebThings Gateway Zigbee adapter add-on
 * Owner: (none)
 * Owner(s) Emeritus: [@dhylands](https://github.com/dhylands)
-* Peers: (none)
+* Peers: [@dhylands](https://github.com/dhylands)
 * Source: https://github.com/WebThingsIO/zigbee-adapter/
 
 ### Z-Wave Adapter
 * Description: WebThings Gateway Z-Wave adapter add-on
 * Owner: (none)
 * Owner(s) Emeritus: [@dhylands](https://github.com/dhylands)
-* Peers: (none)
+* Peers: [@dhylands](https://github.com/dhylands)
 * Source: https://github.com/WebThingsIO/zwave-adapter
 
 ## WebThings Framework
