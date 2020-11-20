@@ -1,4 +1,4 @@
-Following a company [restructuring](https://blog.mozilla.org/blog/2020/08/11/changing-world-changing-mozilla/) in August 2020, the WebThings platform is being [spun out](https://discourse.mozilla.org/t/an-important-update-on-mozilla-webthings/67764/11) of Mozilla as an independent open source project, at the new community-run home of [webthings.io](https://webthings.io).
+Following a company [restructuring](https://blog.mozilla.org/blog/2020/08/11/changing-world-changing-mozilla/) in August 2020, the WebThings platform is being [spun out](https://discourse.mozilla.org/t/an-important-update-on-mozilla-webthings/67764) of Mozilla as an independent open source project, at the new community-run home of [webthings.io](https://webthings.io).
 
 As part of the transition the Mozilla IoT remote access service and automatic software updates will be discontinued on 31st December 2020, to be replaced by community-run services at webthings.io which you can transfer to if you choose.
 
