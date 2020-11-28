@@ -68,7 +68,6 @@ The files required for this method don't exist past 0.11, but the instructions s
 ## Testing
 
 * [[Running OAuth Locally]]
-* [[Test Gateway Instance]]
 
 ## Add-ons
 
