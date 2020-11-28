@@ -6,7 +6,8 @@
 6. Push the bump to master.
 7. Tag the release, e.g. `git tag 1.0.0` and push the tag to GitHub.
 8. The CI jobs will take care of most release tasks. Some packages may need to be built manually via `deb/build-deb-manual.sh` and/or `rpm/build-rpm-manual.sh`.
-9. Uncheck the prerelease flag on the release when ready.
+9. Edit the release and add some release notes.
+10. Uncheck the prerelease flag on the release when ready.
 
 # What Comes Next
 1. Gateway's `cron` runs [tools/check-for-update.js](https://github.com/WebThingsIO/gateway/blob/master/tools/check-for-update.js)
