@@ -2,7 +2,7 @@
 2. Bump the version in [`webthings-gateway.spec`](https://github.com/WebThingsIO/gateway/blob/master/rpm/webthings-gateway.spec).
 3. Update the [Debian changelog](https://github.com/WebThingsIO/gateway/blob/master/deb/debian/changelog).
 4. Update the `gateway-addon` node dependency and regenerate `package-lock.json` (e.g. `rm -rf node_modules package-lock.json && npm install`).
-5. Update the `gateway_addon` python dependency in `requirements.txt`.
+5. Update the `gateway_addon` python dependency in [`requirements.txt`](https://github.com/WebThingsIO/gateway/blob/master/requirements.txt).
 6. Push the bump to master.
 7. Tag the release, e.g. `git tag 1.0.0` and push the tag to GitHub.
 8. The CI jobs will take care of most release tasks. Some packages may need to be built manually via `deb/build-deb-manual.sh` and/or `rpm/build-rpm-manual.sh`.
