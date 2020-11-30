@@ -25,14 +25,14 @@ Only module owners may edit this page. They may:
 * Description: WebThings Gateway rules engine
 * Owner: (none)
 * Owner(s) Emeritus: [@hobinjk](https://github.com/hobinjk)
-* Peers: (none)
+* Peers: [@hobinjk](https://github.com/hobinjk)
 * Source: https://github.com/WebThingsIO/gateway/tree/master/src/rules-engine, (various)
 
 ### Logging System
 * Description: WebThings Gateway logging system
 * Owner: (none)
 * Owner(s) Emeritus: [@hobinjk](https://github.com/hobinjk)
-* Peers: (none)
+* Peers: [@hobinjk](https://github.com/hobinjk)
 * Source: (various)
 
 ### Add-ons System
