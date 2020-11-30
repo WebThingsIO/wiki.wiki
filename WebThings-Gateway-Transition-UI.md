@@ -13,3 +13,5 @@ You will also have the option of signing up for the new WebThings newsletter and
 ![Transition dialog](https://user-images.githubusercontent.com/552417/99839402-90240080-2b62-11eb-9a7f-a461dd78e29c.png)
 
 If you choose not to transfer your gateway to the new webthings.io infrastructure then fear not, your gateway will continue to work just as it did before on your local network as it doesn’t rely on any cloud services to function. But please be aware that after 31st December 2020 you will no longer be able to use the mozilla-iot.org remote access service and Mozilla will no longer provide software updates, including security fixes.
+
+If you have any questions or concerns, please share them on the [WebThings forum](https://discourse.mozilla.org/c/iot/252) or the #iot channel on [chat.mozilla.org](https://chat.mozilla.org).
