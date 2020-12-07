@@ -83,6 +83,7 @@ With WebThings, Mozilla aims to create interoperability and user choice on the I
 * SAGE doorbell sensor
 * D-Link Smart Door/Window Sensor (DCH-B112)
 * Sonoff Zigbee DIY Smart Switch- BASICZBR3
+* [Sinope Inline Thermostat TH1124ZB] (https://www.amazon.ca/-/fr/Thermostat-intelligent-chauffage-%C3%A9lectrique-TH1124ZB/dp/B0785H4DDG/)
 * Many other Zigbee smart plugs, sensors, switches and bulbs using the Home Automation profile should also work. Please add devices you have tested to this wiki page.
 
 The following Xiaomi devices have been seen working, but most of the battery powered Xiaomi devices do not follow
