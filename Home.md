@@ -115,3 +115,13 @@ The files required for this method don't exist past 0.11, but the instructions s
 # Environment Setup
 
 * [Setup of eslint in PyCharm](./PyCharm-Setup) - Get PyCharm to use the proper linting tool for the WebThings Gateway
+
+
+
+This work is licensed under a
+[Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa].
+
+[![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
+
+[cc-by-sa]: http://creativecommons.org/licenses/by-sa/4.0/
+[cc-by-sa-image]: https://licensebuttons.net/l/by-sa/4.0/88x31.png
