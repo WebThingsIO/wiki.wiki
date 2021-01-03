@@ -1,9 +1,10 @@
 # Method 1 - Use a Philips Hue Dimmer Switch
 
 1. Turn the bulb on (ensure there are no others in the same lamp, as they could be reset too, using this method).
+It is important that the bulb has just been turned on. If the bulbs are connected to power for some time already, disconnect them, wait for a second and connect them again.
 1. Hold the remote within 4 inches of the bulb.
 1. Press and hold the  1st (On / I in some countries) and the and 4th (Off / O in some countries) buttons simultaneously for about 10 seconds, until the bulb starts blinking on and off.
-1. If the bulb stopped blinking (it will normally turn fully on again after reset) and the green LED on the remote (top left of the remote) blinked green - your bulb is reset.
+1. If the bulb stopped blinking (it will normally turn fully on again after reset) and the green LED on the remote (top left of the remote) blinked green - your bulb is reset. It's very tempting to release the buttons when the bulb starts blinking. Don't do that! You must keep the buttons pressed until the bulb turns on continuously.
 
 This method can be used for nearly ALL ZigBee light bulbs (confirmed for IKEA Tradfri and OSRAM) and some other ZigBee devices (confirmed for OSRAM ZigBee Plugs).
 
