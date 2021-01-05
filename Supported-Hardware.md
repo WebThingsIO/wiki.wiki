@@ -132,6 +132,7 @@ working. This may depend on the other "router" devices found on the Zigbee netwo
   * [Foscam R2](https://www.foscam.com/R2.html) IP camera (supports ONVIF)
 * FEIT Electric
   * [Indoor Smart Plug](https://www.feit.com/product/indoor-smart-wifi-wall-plug-alexa-google-assistant) 
+  * [Smart Wifi Bulb](https://www.feit.com/product/smart-wifi-bulb-color-changing-tunable-white-2/) - via Tuya platform add on.
   * Possibly most other devices, all via the Tuya platform add on.
 * Google
   * [Chromecast](https://store.google.com/category/home_entertainment)
