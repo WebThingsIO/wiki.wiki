@@ -97,6 +97,12 @@ Only module owners may edit this page. They may:
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/docs
 
+## Outreach
+* Description: Promotion of the WebThings project through conference talks, webinars, training, workshops, papers etc.
+* Owner: [@kgiori](https://github.com/kgiori), [@rzr](https://github.com/rzr)
+* Peers: (none)
+* Source: https://discourse.mozilla.org/t/community-events-online-offline/67756
+
 ## Module Ownership System
 * Description: The governance system of the WebThings project
 * Owner: [@benfrancis](https://github.com/benfrancis)
