@@ -11,13 +11,15 @@ Only module owners may edit this page. They may:
 # WebThings
 
 * Description: Top level WebThings module
-* Owner: [@benfrancis](https://github.com/benfrancis), [@mrstegeman](https://github.com/mrstegeman)
+* Owner: [@benfrancis](https://github.com/benfrancis)
+* Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO
 
 ## WebThings Gateway
 * Description: [WebThings Gateway](https://webthings.io/gateway)
-* Owner: [@benfrancis](https://github.com/benfrancis), [@mrstegeman](https://github.com/mrstegeman)
+* Owner: [@benfrancis](https://github.com/benfrancis)
+* Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman)
 * Peers: [@tim-hellhake](https://github.com/tim-hellhake)
 * Source: https://github.com/WebThingsIO/gateway
 
@@ -37,10 +39,30 @@ Only module owners may edit this page. They may:
 
 ### Add-ons System
 * Description: WebThings Gateway add-ons system
-* Owner: [@mrstegeman](https://github.com/mrstegeman)
-* Owner(s) Emeritus: [@dhylands](https://github.com/dhylands)
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Owner(s) Emeritus: [@dhylands](https://github.com/dhylands), [@mrstegeman](https://github.com/mrstegeman)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/gateway/tree/master/src/plugin
+
+### Example Add-ons
+* Description: WebThings Gateway example add-ons
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/example-adapter/, https://github.com/WebThingsIO/example-extension/, https://github.com/WebThingsIO/example-notifier/
+
+### Philips Hue Adapter
+* Description: WebThings Gateway Philips Hue adapter add-on
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Owner(s) Emeritus: [@hobinjk](https://github.com/hobinjk)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/philips-hue-adapter/
+
+### Web Thing Adapter
+* Description: WebThings Gateway native web thing adapter add-on
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Owner(s) Emeritus: [@hobinjk](https://github.com/hobinjk)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/thing-url-adapter/
 
 ### Zigbee Adapter
 * Description: WebThings Gateway Zigbee adapter add-on
@@ -58,16 +80,35 @@ Only module owners may edit this page. They may:
 
 ## WebThings Framework
 * Description: [WebThings Framework](https://webthings.io/framework)
-* Owner: [@mrstegeman](https://github.com/mrstegeman)
+* Owner: (none)
+* Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/webthing-node, https://github.com/WebThingsIO/webthing-python, https://github.com/WebThingsIO/webthing-java, https://github.com/WebThingsIO/webthing-rust, https://github.com/WebThingsIO/webthing-arduino, https://github.com/WebThingsIO/webthing-upy
 
 ### webthing-arduino
 * Description: Arduino web thing library
-* Owner: (none)
+* Owner: [@rzr](https://github.com/rzr)
 * Peers: (none)
 * Owner(s) Emeritus: [@hobinjk](https://github.com/hobinjk)
 * Source: https://github.com/WebThingsIO/webthing-arduino
+
+### webthing-java
+* Description: Java web thing library
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/webthing-java
+
+### webthing-node
+* Description: Node.js web thing library
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/webthing-node
+
+### webthing-rust
+* Description: Rust web thing library
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/webthing-rust
 
 ### webthing-upy
 * Description: MicroPython web thing library
@@ -79,8 +120,8 @@ Only module owners may edit this page. They may:
 ## WebThings Cloud
 ### Registration Server
 * Description: Registration server
-* Owner: [@mrstegeman](https://github.com/mrstegeman)
-* Owner(s) Emeritus: [@fabricedesre](https://github.com/fabricedesre)
+* Owner: [@benfrancis](https://github.com/benfrancis)
+* Owner(s) Emeritus: [@fabricedesre](https://github.com/fabricedesre), [@mrstegeman](https://github.com/mrstegeman)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/registration_server
 
