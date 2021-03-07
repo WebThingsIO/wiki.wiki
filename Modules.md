@@ -66,7 +66,7 @@ Only module owners may edit this page. They may:
 
 ### Zigbee Adapter
 * Description: WebThings Gateway Zigbee adapter add-on
-* Owner: (none)
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
 * Owner(s) Emeritus: [@dhylands](https://github.com/dhylands)
 * Peers: [@dhylands](https://github.com/dhylands)
 * Source: https://github.com/WebThingsIO/zigbee-adapter/
@@ -103,6 +103,12 @@ Only module owners may edit this page. They may:
 * Owner: [@tim-hellhake](https://github.com/tim-hellhake)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/webthing-node
+
+### webthing-python
+* Description: Python web thing library
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/webthing-python
 
 ### webthing-rust
 * Description: Rust web thing library
