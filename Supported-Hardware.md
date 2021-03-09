@@ -203,6 +203,16 @@ Most Wi-Fi and BLE devices should work. Below is a list of _tested_ devices.
 * [Koogeek KLUP1](https://blakadder.github.io/templates/kogeek_KLUP1.html) The UK version after flashing with Tasmota supported by the Tasmota Adapter  
 * [Arlec Smart Plug PC190HA](https://www.bunnings.com.au/arlec-smart-plug-in-socket-with-grid-connect_p0135440) (AU) -[Instructions](Arlec-Smart-Plug)
 
+### Native web things
+(support the Web of Things directly)
+* [alfa46](https://www.alfa46.com)
+  * [RGB LED Stripe](https://www.alfa46.com/products/iot-rgb-stripe-1/iot-rgb-stripe-1.html)
+  * [Temperature sensor](https://www.alfa46.com/products/iot-thermometer/iot-thermometer.html)
+  * [LED PWM 12V, 2(4)-channels](https://www.alfa46.com/products/iot-led-2-channels/iot-led-2-channels.html)
+  * [Humidity sensor](https://www.alfa46.com/products/iot-humidity/iot-humidity.html)
+  * [Thermostat](https://www.alfa46.com/products/iot-thermostat/iot-thermostat.html)
+  * [Dual Light](https://www.alfa46.com/products/iot-dual-light/iot-dual-light.html)
+
 ### Other
 
 * Raspberry Pi GPIO
