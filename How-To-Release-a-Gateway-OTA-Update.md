@@ -21,11 +21,11 @@
 5. Extract `gateway-<hash>.tar.gz` into `gateway_new`, overwriting any matching
    files
 6. Replace `gateway_new/node_modules` with the new release's `node_modules`
-7. Stop `mozilla-iot-gateway.service`
+7. Stop `webthings-gateway.service`
 8. Move the current gateway to `gateway_old`
 9. Move the new gateway to `gateway`
 10. Run `./tools/post-update.sh`
-11. Start `mozilla-iot-gateway.service`
+11. Start `webthings-gateway.service`
 
 # Rolling Back
 1. Move the current gateway to `gateway_failed`
