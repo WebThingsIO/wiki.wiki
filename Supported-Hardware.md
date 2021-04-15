@@ -139,6 +139,8 @@ working. This may depend on the other "router" devices found on the Zigbee netwo
 * Google
   * [Chromecast](https://store.google.com/category/home_entertainment)
   * [Google Home Mini](https://store.google.com/ca/product/google_home_mini)
+* Konnected.io
+  * [Konnected Alarm Panel](https://konnected.io/collections/shop-now/products/konnected-alarm-panel-wired-alarm-system-conversion-kit)
 * LG
   * [webOS-based Smart Televisions](https://www.lg.com/us/tvs)
 * LIFX
@@ -234,4 +236,3 @@ Most Wi-Fi and BLE devices should work. Below is a list of _tested_ devices.
 * [Serial devices](https://github.com/mozilla-iot/serial-adapter)
 * [Pimoroni Blinkt!](https://shop.pimoroni.com/products/blinkt)
 * [X10](https://www.x10.com/)
-* [Konnected Alarm Panel](https://konnected.io/collections/shop-now/products/konnected-alarm-panel-wired-alarm-system-conversion-kit)
