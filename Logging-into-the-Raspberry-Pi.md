@@ -18,7 +18,7 @@ The image that we distribute has the serial console enabled by default.
 
 # Method 3 - Use SSH
 
-Mount the SD card from the Raspberry Pi in your host computer and create an empty file called `ssh` (no extension, all lowercase) in the root of the `boot` partition. There are 2 partitions on the SD card. The first partition is the boot partition and is formatted using FAT, so it should be mountable under Windows, Mac, and Linux. The second partition is EXT4 and is only mountable under Linux.
+Firstly, if you have installed the gateway onto the SD card, the rest of this paragraph is unnecessary, since you can just go to the Settings/Developer page and choose the checkbox to "Enable SSH". Otherwise, mount the SD card from the Raspberry Pi in your host computer and create an empty file called `ssh` (no extension, all lowercase) in the root of the `boot` partition. There are 2 partitions on the SD card. The first partition is the boot partition and is formatted using FAT, so it should be mountable under Windows, Mac, and Linux. The second partition is EXT4 and is only mountable under Linux.
 
 Properly eject the SD card and then boot up the Raspberry Pi. It will detect the `ssh` file and enable the SSH server. Login to the Raspberry Pi using:
 ```
@@ -28,7 +28,7 @@ and provide a password of `raspberry`. Note that using SSH requires a network co
 
 # Enabling Wifi
 
-You can create a `wpa_supplicant.conf` file and put it into the `/boot` partition (there are 2 partitions on the SD card, the first is a FAT formatted boot partition and the second is an EXT4 formatted partition with the root filesystem). Your `wpa_supplicant.conf` file should look like this:
+Note that if you install the gateway, this process is unnecessary, since the gateway will set up its own WiFi link you can connect to, and you tell it your WiFi info, as documented elsewhere. Otherwise, you can create a `wpa_supplicant.conf` file and put it into the `/boot` partition (there are 2 partitions on the SD card, the first is a FAT formatted boot partition and the second is an EXT4 formatted partition with the root filesystem). Your `wpa_supplicant.conf` file should look like this:
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
