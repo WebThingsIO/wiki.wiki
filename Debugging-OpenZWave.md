@@ -2,9 +2,11 @@
 
 The default configuration of the OpenZWave library will have logging enabled and the contents will go into a file called `OZW_Log.txt` in the directory where `app.js` was run.
 
-You can also cause the debug output to be directed to stdout. One way to do this is to edit the file [adapters/zwave/zwave-adapter.js](https://github.com/moziot/gateway/blob/2580d6fd45c4d3bfdeb70bbd6e8fe79cb78f197b/adapters/zwave/zwave-adapter.js#L32) file, find the ConsoleOutput option and set it to true.
+You can also cause the debug output to be directed to stdout. One way to do this is to edit the file [adapters/zwave/zwave-adapter.js](https://github.com/WebThingsIO/gateway/blob/2580d6fd45c4d3bfdeb70bbd6e8fe79cb78f197b/adapters/zwave/zwave-adapter.js#L32) file, find the ConsoleOutput option and set it to true.
 
 When you restart the node server, you will then see copious amounts of logging.
+
+Note that many z-wave devices will just start working after a reboot of the gateway, so if a thing fails to add when you have paired it, try rebooting the gateway and adding again before resetting the device.
 
 # Build a debug version of libopenzwave
 
