@@ -58,11 +58,18 @@ Only module owners may edit this page. They may:
 * Source: https://github.com/WebThingsIO/philips-hue-adapter/
 
 ### Web Thing Adapter
-* Description: WebThings Gateway native web thing adapter add-on
+* Description: WebThings Gateway legacy native web thing adapter add-on
 * Owner: [@tim-hellhake](https://github.com/tim-hellhake)
 * Owner(s) Emeritus: [@hobinjk](https://github.com/hobinjk)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/thing-url-adapter/
+
+### WoT Adapter
+* Description: WebThings Gateway W3C compliant native web thing adapter add-on
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Owner(s) Emeritus: (none)
+* Peers: (none)
+* Source: https://github.com/WebThingsIO/wot-adapter
 
 ### Zigbee Adapter
 * Description: WebThings Gateway Zigbee adapter add-on
