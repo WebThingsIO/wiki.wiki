@@ -91,7 +91,7 @@ The following Xiaomi devices have been seen working, but most of the battery pow
 the Zigbee spec, and may or may not work reliably. Some devices will work for a while after paired, but then stop
 working. This may depend on the other "router" devices found on the Zigbee network. Apparently, Xiaomi is addressing this and some newer devices are Zigbee 3.0 compliant. See: https://community.smartthings.com/t/original-aqara-xiaomi-zigbee-sensors-contact-temp-motion-button-outlet-leak-etc/113253/1103
 
-* [Xiaomi Aqara WSDCGQ11LM temperature/pressure/humidity](https://www.aqara.com/en/temperature_and_humidity_sensor-product.html) (square) (lumi.weather)
+* Xiaomi Aqara WSDCGQ11LM temperature/pressure/humidity (square) (lumi.weather)
 * Xiaomi MCCGQ01LM door and window sensor (lumi.sensor_magnet)
 * Xiaomi WXKG01LM Smart Wireless Switch (lumi.sensor_switch)
 * Xiaomi RTCGQ01LM IR Motion Sensor (lumi.sensor_motion)
