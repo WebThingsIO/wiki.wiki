@@ -216,6 +216,8 @@ Most Wi-Fi and BLE devices should work. Below is a list of _tested_ devices.
   * [Motion sensor](https://www.alfa46.com/products/iot-motion-sensor/iot-motion-sensor.html)
   * [Door sensor](https://www.alfa46.com/products/iot-door-sensor/iot-door-sensor.html)
   * [Humidity sensor](https://www.alfa46.com/products/iot-humidity/iot-humidity.html)
+  * [4 digital inputs](https://www.alfa46.com/products/iot-4-inputs/iot-4-inputs.html)
+  * [4 digital outputs](https://www.alfa46.com/products/iot-4-outputs/iot-4-outputs.html)
   * [Thermostat](https://www.alfa46.com/products/iot-thermostat/iot-thermostat.html)
   * [Dual Light](https://www.alfa46.com/products/iot-dual-light/iot-dual-light.html)
 
