@@ -68,7 +68,7 @@ Only module owners may edit this page. They may:
 * Description: WebThings Gateway W3C compliant native web thing adapter add-on
 * Owner: [@tim-hellhake](https://github.com/tim-hellhake)
 * Owner(s) Emeritus: (none)
-* Peers: (none)
+* Peers: @relu91
 * Source: https://github.com/WebThingsIO/wot-adapter
 
 ### Zigbee Adapter
