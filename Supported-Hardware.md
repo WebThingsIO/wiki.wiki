@@ -102,6 +102,7 @@ working. This may depend on the other "router" devices found on the Zigbee netwo
 
 * [Aeotec Smart Switch 6](https://aeotec.com/z-wave-plug-in-switch)
 * [Aeotec Smart Dimmer 6](https://aeotec.com/z-wave-plug-in-dimmer)
+* [Aeotec Multi Sensor 6](https://aeotec.com/z-wave-sensor) Pairs with Aeotec Z-Stick Gen5. fully functional, except can't adjust sensitivity.
 * [Devolo Smartmetering Plug](https://www.devolo.com/en/Products/devolo-Home-Control-Smart-Metering-Plug)
 * [Fibaro Wall Plug 2 FGWPF-102-ZW5](https://www.fibaro.com/en/products/wall-plug/)
 * [GE ZW4103 - Plug-in Smart Switch](https://products.z-wavealliance.org/products/1435)
