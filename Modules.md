@@ -85,6 +85,13 @@ Only module owners may edit this page. They may:
 * Peers: [@dhylands](https://github.com/dhylands)
 * Source: https://github.com/WebThingsIO/zwave-adapter
 
+### Virtual Things adapter
+* Description: WebThings Gateway virtual things adapter add-on for testing new capabilities
+* Owner: (none)
+* Owner(s) Emeritus: (none)
+* Peers: [@tim-hellhake](https://github.com/tim-hellhake)
+* Source: https://github.com/WebThingsIO/virtual-things-adapter
+
 ## WebThings Framework
 * Description: [WebThings Framework](https://webthings.io/framework)
 * Owner: (none)
