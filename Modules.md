@@ -11,16 +11,16 @@ Only module owners may edit this page. They may:
 # WebThings
 
 * Description: Top level WebThings module
-* Owner: [@benfrancis](https://github.com/benfrancis)
-* Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman)
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman), [@benfrancis](https://github.com/benfrancis)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO
 
 ## WebThings Gateway
 * Description: [WebThings Gateway](https://webthings.io/gateway)
-* Owner: [@benfrancis](https://github.com/benfrancis)
+* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
 * Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman)
-* Peers: [@tim-hellhake](https://github.com/tim-hellhake)
+* Peers: [@benfrancis](https://github.com/benfrancis)
 * Source: https://github.com/WebThingsIO/gateway
 
 ### Rules Engine
@@ -89,7 +89,7 @@ Only module owners may edit this page. They may:
 * Description: WebThings Gateway virtual things adapter add-on for testing new capabilities
 * Owner: (none)
 * Owner(s) Emeritus: (none)
-* Peers: [@tim-hellhake](https://github.com/tim-hellhake)
+* Peers: [@bewee](https://github.com/bewee), [@tim-hellhake](https://github.com/tim-hellhake)
 * Source: https://github.com/WebThingsIO/virtual-things-adapter
 
 ## WebThings Framework
@@ -140,15 +140,16 @@ Only module owners may edit this page. They may:
 ## WebThings Cloud
 ### Registration Server
 * Description: Registration server
-* Owner: [@benfrancis](https://github.com/benfrancis)
-* Owner(s) Emeritus: [@fabricedesre](https://github.com/fabricedesre), [@mrstegeman](https://github.com/mrstegeman)
+* Owner: 
+* Owner(s) Emeritus: [@fabricedesre](https://github.com/fabricedesre), [@mrstegeman](https://github.com/mrstegeman), [@benfrancis](https://github.com/benfrancis)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/registration_server
 
 ## WebThings website
 * Description: The WebThings website at [webthings.io](https://webthings.io)
-* Owner: [@benfrancis](https://github.com/benfrancis)
-* Peers: (none)
+* Owner: (none)
+* Owner(s) Emeritus: [@benfrancis](https://github.com/benfrancis)
+* Peers: 
 * Source: https://github.com/webthingsio/webthingsio.github.io
 
 ## Documentation
@@ -166,6 +167,7 @@ Only module owners may edit this page. They may:
 
 ## Module Ownership System
 * Description: The governance system of the WebThings project
-* Owner: [@benfrancis](https://github.com/benfrancis)
+* Owner: [@disquisitioner](https://github.com/disquisitioner), [@kgiori](https://github.com/kgiori), [@rzr](https://github.com/rzr), [@createcandle](https://github.com/createcandle), [@tim-hellhake](https://github.com/tim-hellhake)
+* Owner(s) Emeritus: [@benfrancis](https://github.com/benfrancis)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/wiki/wiki/Module-Ownership-System
