@@ -20,7 +20,7 @@ Only module owners may edit this page. They may:
 * Description: [WebThings Gateway](https://webthings.io/gateway)
 * Owner: [@tim-hellhake](https://github.com/tim-hellhake)
 * Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman)
-* Peers: [@benfrancis](https://github.com/benfrancis)
+* Peers: [@benfrancis](https://github.com/benfrancis), [@relu91](https://github.com/relu91)
 * Source: https://github.com/WebThingsIO/gateway
 
 ### Rules Engine
