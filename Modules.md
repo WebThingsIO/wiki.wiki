@@ -11,8 +11,8 @@ Only module owners may edit this page. They may:
 # WebThings
 
 * Description: Top level WebThings module
-* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
-* Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman), [@benfrancis](https://github.com/benfrancis)
+* Owner: [@benfrancis](https://github.com/benfrancis), [@tim-hellhake](https://github.com/tim-hellhake)
+* Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO
 
