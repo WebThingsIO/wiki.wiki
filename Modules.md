@@ -167,7 +167,7 @@ Only module owners may edit this page. They may:
 
 ## Module Ownership System
 * Description: The governance system of the WebThings project
-* Owner: [@disquisitioner](https://github.com/disquisitioner), [@kgiori](https://github.com/kgiori), [@rzr](https://github.com/rzr), [@createcandle](https://github.com/createcandle), [@tim-hellhake](https://github.com/tim-hellhake)
-* Owner(s) Emeritus: [@benfrancis](https://github.com/benfrancis)
+* Owner: [@benfrancis](https://github.com/benfrancis)
+* Owner(s) Emeritus: [@disquisitioner](https://github.com/disquisitioner), [@kgiori](https://github.com/kgiori), [@rzr](https://github.com/rzr), [@createcandle](https://github.com/createcandle), [@tim-hellhake](https://github.com/tim-hellhake)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/wiki/wiki/Module-Ownership-System
