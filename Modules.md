@@ -48,7 +48,7 @@ Only module owners may edit this page. They may:
 * Description: WebThings Gateway example add-ons
 * Owner: [@tim-hellhake](https://github.com/tim-hellhake)
 * Peers: (none)
-* Source: https://github.com/WebThingsIO/example-adapter/, https://github.com/WebThingsIO/example-extension/, https://github.com/WebThingsIO/example-notifier/
+* Source: https://github.com/WebThingsIO/example-adapter/, https://github.com/WebThingsIO/example-extension/, https://github.com/WebThingsIO/example-notifier/, https://github.com/WebThingsIO/example-adapter-rust
 
 ### Philips Hue Adapter
 * Description: WebThings Gateway Philips Hue adapter add-on
