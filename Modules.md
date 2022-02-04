@@ -11,16 +11,16 @@ Only module owners may edit this page. They may:
 # WebThings
 
 * Description: Top level WebThings module
-* Owner: [@benfrancis](https://github.com/benfrancis), [@tim-hellhake](https://github.com/tim-hellhake)
+* Owner(s): [@benfrancis](https://github.com/benfrancis), [@tim-hellhake](https://github.com/tim-hellhake)
 * Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO
 
 ## WebThings Gateway
 * Description: [WebThings Gateway](https://webthings.io/gateway)
-* Owner: [@tim-hellhake](https://github.com/tim-hellhake)
+* Owner(s): [@benfrancis](https://github.com/benfrancis), [@tim-hellhake](https://github.com/tim-hellhake)
 * Owner(s) Emeritus: [@mrstegeman](https://github.com/mrstegeman)
-* Peers: [@benfrancis](https://github.com/benfrancis), [@relu91](https://github.com/relu91)
+* Peers: [@relu91](https://github.com/relu91)
 * Source: https://github.com/WebThingsIO/gateway
 
 ### Rules Engine
@@ -140,15 +140,15 @@ Only module owners may edit this page. They may:
 ## WebThings Cloud
 ### Registration Server
 * Description: Registration server
-* Owner: 
-* Owner(s) Emeritus: [@fabricedesre](https://github.com/fabricedesre), [@mrstegeman](https://github.com/mrstegeman), [@benfrancis](https://github.com/benfrancis)
+* Owner: [@benfrancis](https://github.com/benfrancis)
+* Owner(s) Emeritus: [@fabricedesre](https://github.com/fabricedesre), [@mrstegeman](https://github.com/mrstegeman)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/registration_server
 
 ## WebThings website
 * Description: The WebThings website at [webthings.io](https://webthings.io)
-* Owner: (none)
-* Owner(s) Emeritus: [@benfrancis](https://github.com/benfrancis)
+* Owner: [@benfrancis](https://github.com/benfrancis)
+* Owner(s) Emeritus:
 * Peers: 
 * Source: https://github.com/webthingsio/webthingsio.github.io
 
