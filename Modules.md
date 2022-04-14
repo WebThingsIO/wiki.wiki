@@ -148,7 +148,7 @@ Only module owners may edit this page. They may:
 ## WebThings App
 ### Android App
 * Description: A Web of Things client for Android
-* Owner(s): @arist0v, @benfrancis
+* Owner(s): [@arist0v](https://github.com/arist0v), [@benfrancis](https://github.com/benfrancis)
 * Peer(s):
 * Source: https://github.com/WebThingsIO/android-app/
 
