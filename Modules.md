@@ -145,7 +145,14 @@ Only module owners may edit this page. They may:
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/registration_server
 
-## WebThings website
+## WebThings App
+### Android App
+* Description: A Web of Things client for Android
+* Owner(s): @arist0v, @benfrancis
+* Peer(s):
+* Source: https://github.com/WebThingsIO/android-app/
+
+## WebThings Website
 * Description: The WebThings website at [webthings.io](https://webthings.io)
 * Owner: [@benfrancis](https://github.com/benfrancis)
 * Owner(s) Emeritus:
