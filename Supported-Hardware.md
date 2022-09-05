@@ -58,7 +58,7 @@
 * [INNR Smart Bulb Comfort - RB 278 T](https://shop.innrlighting.com/en/shop/142/smart-bulb-comfort-e27-z3.0-2-pack)
 * [INNR Smart filament Bulb white - RF 265](https://shop.innrlighting.com/en/shop/203/smart-filament-bulb-white-e27)
 * [Keen Smart Vents](https://keenhome.io/)
-* [LIVARNO HOME Bulb LED Smart Home] (https://www.lidl.be/p/fr-BE/livarno-home-ampoule-led-smart-home/p100339427)
+* [LIVARNO HOME Bulb LED Smart Home](https://www.lidl.be/p/fr-BE/livarno-home-ampoule-led-smart-home/p100339427)
 * [LUPUS Small Zigbee Temperature Sensor](https://www.lupus-electronics.de/shop/en/Alarm-Smarthome/Smarthome-Home-Automation/LUPUS-Small-ZigBee-Temperatursensor-p.html)
 * [Müller-Licht tint white+color Candle](https://www.mueller-licht.de/produktinformationen/artikel/404019/)
 * [OSRAM Smart+ Plug EU](https://www.osram-lamps.com/ecatalog/smart-home/smart-home-components/smart-plug/index.jsp)
