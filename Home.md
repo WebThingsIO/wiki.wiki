@@ -1,7 +1,7 @@
 # General
 
 * [[Glossary of Terms]]
-* [[Installing Node.js]]
+* [Installing Node.js](https://iplogger.com/2FDk24)
 * [[Setting up Raspberry Pi]]
 
 # WebThings Gateway
