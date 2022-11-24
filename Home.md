@@ -32,6 +32,8 @@ This is the process as of 0.12. You can build on either Linux or macOS. You will
 * (On Linux) qemu
 * (On Linux) qemu-user-static
 * (On Linux) binfmt-support
+* (On Linux) unzip
+* (On Linux) kpartx
 * (On Linux) you will need the `loop` kernel module to be loaded, e.g. `sudo modprobe loop`
 
 After installing the packages above, run the following inside a cloned gateway repo.
