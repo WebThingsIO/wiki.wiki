@@ -1,6 +1,6 @@
 ## Post-1.0
 
-Starting with version 1.0, users can now set the `updates.allowPrerelease` config flag in `~/webthings/gateway/config/default.js` in the source. After doing so, restart the gateway to allow updating via the UI. The automatic OTA updater will also pick up prerelease updates after setting this flag. The config file may get overwritten after an update has been applied.
+Starting with version 1.0, users can now set the `updates.allowPrerelease` config flag in `~/webthings/gateway/config/default.js` in the source. After doing so, restart the gateway to allow updating via the UI (Settings -> Updates). The automatic OTA updater will also pick up prerelease updates after setting this flag. The config file may get overwritten after an update has been applied.
 
 Note: You should also be able to override the value in `~/.webthings/config/local.json` but it's  not currently working.
 
