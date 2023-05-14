@@ -86,6 +86,7 @@
 * D-Link Smart Door/Window Sensor (DCH-B112)
 * D-Link Smart Motion Sensor (DCH-B122)
 * Sonoff Zigbee DIY Smart Switch- BASICZBR3
+* Sonoff Zigbee Door/Window Sensor- SNZB-04
 * Sonoff Zigbee Button/Switch- SNZB-01 (Note: only single press works, not double press or long press)
 * [Sinope Inline Thermostat TH1124ZB](https://www.amazon.ca/-/fr/Thermostat-intelligent-chauffage-%C3%A9lectrique-TH1124ZB/dp/B0785H4DDG/)
 * Zigbee Relay from Amazon- MHCOZY 1 Channel 5V 12V ZigBee Smart Relay (https://www.amazon.com/MHCOZY-Adjustable-Selflock-Momentary-SmartThings/dp/B08X218VMR/ref=sr_1_2?keywords=Zigbee+Wireless+Relay&qid=1649554672&sr=8-2)
