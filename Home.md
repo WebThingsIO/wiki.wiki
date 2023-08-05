@@ -6,7 +6,7 @@
 
 # WebThings Gateway
 
-* [REST & WebSocket API](https://iot.mozilla.org/wot/)
+* [REST & WebSocket API](https://webthings.io/schemas/)
     * [Differences with W3C Spec](./Mozilla-W3C-Differences)
 * [Schemas](https://iot.mozilla.org/schemas/) - used in thing descriptions provided by API
 * [Getting Started Guide](https://iot.mozilla.org/docs/gateway-getting-started-guide.html)
