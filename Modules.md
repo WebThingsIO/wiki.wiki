@@ -157,12 +157,19 @@ Only module owners may edit this page. They may:
 * Owner: [@benfrancis](https://github.com/benfrancis)
 * Owner(s) Emeritus:
 * Peers: 
-* Source: https://github.com/webthingsio/webthingsio.github.io
+* Source: https://github.com/WebThingsIO/webthingsio.github.io
 
-## Documentation
+### WebThings Blog
+* Description: The WebThings blog at [webthings.io/blog](https://webthings.io/blog)
+* Owner: [@benfrancis](https://github.com/benfrancis)
+* Owner(s) Emeritus:
+* Peers: 
+* Source: https://github.com/WebThingsIO/blog
+
+### WebThings Documentation
 * Description: WebThings Documentation
-* Owner: [@disquisitioner](https://github.com/disquisitioner)
-* Owner(s) Emeritus: [@kgiori](https://github.com/kgiori)
+* Owner: [@benfrancis](https://github.com/benfrancis)
+* Owner(s) Emeritus: [@kgiori](https://github.com/kgiori), [@disquisitioner](https://github.com/disquisitioner)
 * Peers: (none)
 * Source: https://github.com/WebThingsIO/docs
 
