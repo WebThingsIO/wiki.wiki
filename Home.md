@@ -90,6 +90,7 @@ The files required for this method don't exist past 0.11, but the instructions s
 * [[Adapter IPC]] - Inter-process communications between an add-on and the gateway
 * [[Command Line Tool]] - Useful for debugging
 * [[Using the debug controller]]
+* [[Updating add-ons for WebThings Gateway 2.0]]
 
 ### Z-Wave
 
